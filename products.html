@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>All Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assests/css/style.css">
+  </head>
+  <body>
+    <header class="p-3 bg-dark text-white">
+       <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="./assests/images/main logl.jpg" alt="Main Logo" width="40" height="40" class="me-2 rounded-circle">
+      <span class="text-success">API project</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto"> 
+        <li class="nav-item">
+          <a class=" text-success nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="text-success nav-link" href="products.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="text-success nav-link" href="categories.html">Categories</a>
+        </li>
+       
+      </ul>
+    </div>
+
+  </div>
+</nav>
+ 
+    </header>
+    <main class="products-cont container mb-5">
+      <h1 class="text-success text-center mb-4">All Products</h1>
+
+  <section class="add-form-section mb-4">
+        <div class="card p-4 shadow-sm">
+          <h4 class="text-success mb-3">Add Product</h4>
+          <form id="addProductForm" class="row g-3">
+            <div class="col-md-4">
+              <input type="text" id="productTitle" class="form-control" placeholder="Product Title" required>
+            </div>
+            <div class="col-md-3">
+              <input type="number" id="productPrice" class="form-control" placeholder="Price" min="0" required>
+            </div>
+            <div class="col-md-3">
+              <input type="text" id="productCategory" class="form-control" placeholder="Category" required>
+            </div>
+            <div class="col-md-2 d-grid">
+              <button class="btn btn-success" type="submit">Add Product</button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <div class="row mb-3">
+        <div class="col-md-6 mb-2">
+          <label for="sortPrice" class="form-label">Sort by Price:</label>
+          <select id="sortPrice" class="form-select">
+            <option value="default">Default</option>
+            <option value="asc">Low to High</option>
+            <option value="desc">High to Low</option>
+          </select>
+        </div>
+        <div class="col-md-6 mb-2">
+          <label for="sortTitle" class="form-label">Sort by Title:</label>
+          <select id="sortTitle" class="form-select">
+            <option value="default">Default</option>
+            <option value="asc">A-Z</option>
+            <option value="desc">Z-A</option>
+          </select>
+        </div>
+      </div>
+      <div class="row g-4" id="productsContainer">
+      </div>
+      <nav aria-label="Page navigation" class="mt-4">
+        <ul class="pagination justify-content-center" id="pagination">
+        </ul>
+      </nav>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="assests/js/add_forms.js"></script>
+    <script src="assests/js/products.js"></script>
+  </body>
+</html>
